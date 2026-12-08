@@ -1,16 +1,16 @@
 {
   "draft": false,
-  "revision": "235408b3-da52-4841-b2a0-51b7f2986a0a",
+  "revision": "4e7a3df9-f56e-4af7-9970-4a5b80fc4fca",
   "appearance": {
     "colors": {
-      "paper": "#000000",
-      "ink": "#edf1f5",
-      "muted": "#b6c2cf",
-      "accent": "#0e5200",
-      "accent2": "#8fd6a4",
-      "dark": "#202d39",
-      "white": "#1d2731",
-      "line": "#394957"
+      "paper": "#f1f3f4",
+      "ink": "#202830",
+      "muted": "#52606c",
+      "accent": "#435c78",
+      "accent2": "#c0d3e8",
+      "dark": "#202d3a",
+      "white": "#ffffff",
+      "line": "#d5dce2"
     },
     "copy": {
       "heroKicker": "Engineering portfolio",
