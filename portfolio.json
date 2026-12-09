@@ -1,6 +1,6 @@
 {
   "draft": false,
-  "revision": "719748b5-1f88-43ff-b316-239c239864cc",
+  "revision": "a2679746-351d-4374-ab2d-5d0546fe9f02",
   "appearance": {
     "colors": {
       "paper": "#f1f3f4",
@@ -80,9 +80,9 @@
       "overview": "A Blended-Wing RC Aircraft I plan to equip with ArduPilot for autonomous missions. This project started in High school, with my capstone being a study on the efficiency gains offered by a blended-wing aircraft versus a conventional tube-and-wing design. Later, as I got more familiar with both Autodesk Fusion 360 and Autodesk CFD, I redesigned the aircraft using more complex lofted geometries, more efficient airfoils for the intended flight envelope, and hopefully easier manufacturing.",
       "problem": "I wanted to design a high-efficiency aircraft for long-winded flights using ArduPilot or similar autonomous flight software. Through my research, I found Blended-Wing particularly interesting. After quite a while and many revisions, I am now content with the CAD work and am moving into CFD before manufacturing. ",
       "approach": "My plan is to go back and forth between AFD and CAD to find a very efficient design, then hopefully use my university's wind tunnel to validate my findings before moving into building it. I plan to 3d print most of the internal structure out of ASA-Aero and mold the outside skin out of carbon fiber.",
-      "testing": "WIP on Website",
-      "results": "WIP on Website",
-      "contribution": "WIP on Website",
+      "testing": "WIP Ansys CFD to get Lift/drag at multiple AoA values",
+      "results": "TBD",
+      "contribution": "",
       "tools": "Autodesk Fusion 360\nAutodesk CFD\nAnsys CFD",
       "gallery": [
         {
